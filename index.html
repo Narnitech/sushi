@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sushi do Cheff - Cardápio Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="Sushi do Cheff Logo" id="logo-img">
+                <h1>Sushi do Cheff</h1>
+            </div>
+            <p class="tagline">Uma experiência gastronômica japonesa autêntica</p>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="#entradas">Entradas</a></li>
+                <li><a href="#sushis">Sushis</a></li>
+                <li><a href="#sashimis">Sashimis</a></li>
+                <li><a href="#temakis">Temakis</a></li>
+                <li><a href="#combos">Combos</a></li>
+                <li><a href="#bebidas">Bebidas</a></li>
+            </ul>
+            <button class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h2>Arte em Cada Peça</h2>
+            <p>Sabor, tradição e criatividade em um só lugar</p>
+            <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+        </div>
+    </div>
+
+    <main id="cardapio">
+        <section id="entradas" class="menu-section">
+            <h2 class="section-title">Entradas</h2>
+            <div class="card-container">
+                <div class="card menu-item" data-category="entrada">
+                    <div class="card-image">
+                        <img src="img/harumaki.jpg" alt="Harumaki">
+                    </div>
+                    <div class="card-content">
+                        <h3>Harumaki</h3>
+                        <p class="description">Rolinho primavera japonês, recheado com legumes frescos e camarão.</p>
+                        <div class="price">R$ 25,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="entrada">
+                    <div class="card-image">
+                        <img src="img/guioza.jpg" alt="Guioza">
+                    </div>
+                    <div class="card-content">
+                        <h3>Guioza</h3>
+                        <p class="description">Pastel japonês grelhado, recheado com carne suína temperada.</p>
+                        <div class="price">R$ 28,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="entrada">
+                    <div class="card-image">
+                        <img src="img/tempura.jpg" alt="Tempura">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tempura</h3>
+                        <p class="description">Legumes e camarões empanados na farinha tempurá. Crocante por fora, macio por dentro.</p>
+                        <div class="price">R$ 32,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sushis" class="menu-section">
+            <h2 class="section-title">Sushis</h2>
+            <div class="card-container">
+                <div class="card menu-item" data-category="sushi">
+                    <div class="card-image">
+                        <img src="img/uramaki.jpg" alt="Uramaki">
+                        <span class="card-badge popular">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Uramaki Salmão</h3>
+                        <p class="description">Roll invertido com salmão, cream cheese e cebolinha envolto em gergelim.</p>
+                        <div class="price">R$ 35,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="sushi">
+                    <div class="card-image">
+                        <img src="img/hossomaki.jpg" alt="Hossomaki">
+                    </div>
+                    <div class="card-content">
+                        <h3>Hossomaki Kani</h3>
+                        <p class="description">Roll fino de alga recheado com kani e pepino. Tradicional e delicioso.</p>
+                        <div class="price">R$ 29,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="sushi">
+                    <div class="card-image">
+                        <img src="img/niguiri.jpg" alt="Niguiri">
+                        <span class="card-badge chef">Favorito do Chef</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Niguiri de Salmão Maçaricado</h3>
+                        <p class="description">Bolinho de arroz coberto com fatia de salmão fresco maçaricado e molho especial.</p>
+                        <div class="price">R$ 38,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sashimis" class="menu-section">
+            <h2 class="section-title">Sashimis</h2>
+            <div class="card-container">
+                <div class="card menu-item" data-category="sashimi">
+                    <div class="card-image">
+                        <img src="img/sashimi_salmao.jpg" alt="Sashimi de Salmão">
+                        <span class="card-badge popular">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sashimi de Salmão</h3>
+                        <p class="description">10 fatias de salmão fresco importado da Noruega. Corte impecável.</p>
+                        <div class="price">R$ 45,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="sashimi">
+                    <div class="card-image">
+                        <img src="img/sashimi_atum.jpg" alt="Sashimi de Atum">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sashimi de Atum</h3>
+                        <p class="description">10 fatias de atum vermelho, fresco e de textura aveludada.</p>
+                        <div class="price">R$ 48,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="sashimi">
+                    <div class="card-image">
+                        <img src="img/sashimi_mix.jpg" alt="Sashimi Mix">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sashimi Mix</h3>
+                        <p class="description">Combinação de sashimi de salmão, atum e peixe branco. Total de 15 fatias.</p>
+                        <div class="price">R$ 52,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="temakis" class="menu-section">
+            <h2 class="section-title">Temakis</h2>
+            <div class="card-container">
+                <div class="card menu-item" data-category="temaki">
+                    <div class="card-image">
+                        <img src="img/temaki_salmao.jpg" alt="Temaki de Salmão">
+                        <span class="card-badge popular">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Temaki de Salmão</h3>
+                        <p class="description">Cone de alga recheado com arroz, salmão, cream cheese e cebolinha.</p>
+                        <div class="price">R$ 32,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="temaki">
+                    <div class="card-image">
+                        <img src="img/temaki_california.jpg" alt="Temaki Califórnia">
+                    </div>
+                    <div class="card-content">
+                        <h3>Temaki Califórnia</h3>
+                        <p class="description">Cone de alga recheado com arroz, kani, pepino, manga e ovas de massago.</p>
+                        <div class="price">R$ 29,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="temaki">
+                    <div class="card-image">
+                        <img src="img/temaki_spicy.jpg" alt="Temaki Spicy Tuna">
+                        <span class="card-badge hot">Picante</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Temaki Spicy Tuna</h3>
+                        <p class="description">Cone de alga recheado com arroz, atum picado, molho picante e cebolinha.</p>
+                        <div class="price">R$ 34,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="combos" class="menu-section">
+            <h2 class="section-title">Combos</h2>
+            <div class="card-container">
+                <div class="card menu-item" data-category="combo">
+                    <div class="card-image">
+                        <img src="img/combo_executivo.jpg" alt="Combo Executivo">
+                    </div>
+                    <div class="card-content">
+                        <h3>Combo Executivo</h3>
+                        <p class="description">4 uramakis, 4 hossomakis, 4 niguiris de salmão e 6 sashimis de salmão.</p>
+                        <div class="price">R$ 72,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="combo">
+                    <div class="card-image">
+                        <img src="img/combo_casal.jpg" alt="Combo Casal">
+                        <span class="card-badge popular">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Combo Casal</h3>
+                        <p class="description">8 uramakis, 8 hossomakis, 6 niguiris, 10 sashimis, 1 porção de guioza.</p>
+                        <div class="price">R$ 129,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="combo">
+                    <div class="card-image">
+                        <img src="img/combo_familia.jpg" alt="Combo Família">
+                        <span class="card-badge chef">Favorito do Chef</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Combo Família</h3>
+                        <p class="description">15 peças variadas de sushis, 15 sashimis, 2 temakis e 2 porções de entrada à escolha.</p>
+                        <div class="price">R$ 189,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bebidas" class="menu-section">
+            <h2 class="section-title">Bebidas</h2>
+            <div class="card-container">
+                <div class="card menu-item" data-category="bebida">
+                    <div class="card-image">
+                        <img src="img/sake.jpg" alt="Sake">
+                        <span class="card-badge chef">Favorito do Chef</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sake Tradicional</h3>
+                        <p class="description">Sake japonês tradicional. Servido quente ou frio.</p>
+                        <div class="price">R$ 42,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="bebida">
+                    <div class="card-image">
+                        <img src="img/chá_verde.jpg" alt="Chá Verde">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chá Verde</h3>
+                        <p class="description">Chá verde japonês autêntico. Servido quente.</p>
+                        <div class="price">R$ 12,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+                <div class="card menu-item" data-category="bebida">
+                    <div class="card-image">
+                        <img src="img/refrigerante.jpg" alt="Refrigerante">
+                    </div>
+                    <div class="card-content">
+                        <h3>Refrigerante</h3>
+                        <p class="description">Coca-Cola, Guaraná Antarctica, Sprite, Fanta (lata 350ml).</p>
+                        <div class="price">R$ 7,90</div>
+                        <button class="btn order-btn">Pedir</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="order-panel" id="order-panel">
+        <div class="panel-header">
+            <h3>Seu Pedido</h3>
+            <button class="close-panel" id="close-panel">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="panel-body" id="order-items">
+            <!-- Itens do pedido serão adicionados aqui via JavaScript -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Seu carrinho está vazio</p>
+            </div>
+        </div>
+        <div class="panel-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span id="order-total">R$ 0,00</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <div class="floating-cart" id="floating-cart">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cart-count">0</span>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="img/logo.png" alt="Sushi do Cheff Logo">
+                <h2>Sushi do Cheff</h2>
+            </div>
+            <div class="footer-info">
+                <div class="footer-section">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sexta: 11h30 - 15h00 | 18h30 - 23h00</p>
+                    <p>Sábados e Domingos: 11h30 - 23h00</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-phone"></i> (11) 9999-8888</p>
+                    <p><i class="fas fa-envelope"></i> contato@sushidocheff.com.br</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Endereço</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua dos Sabores, 123 - São Paulo, SP</p>
+                </div>
+            </div>
+            <div class="social-media">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Sushi do Cheff. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
